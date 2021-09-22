@@ -6,5 +6,5 @@ Welcome to the CLASS_2022 wiki!
 
 [Class lecture Slides](https://www.lncrna.io/bchm-5631-lectures-info)
 
-[Class pre-cooked excercises in markdown files](https://github.com/boulderrinnlab/CLASS_2022/class_exeRcises)
+[Class pre-cooked excercises in markdown files](https://github.com/boulderrinnlab/CLASS_2022/tree/main/class_exeRcises)
 
