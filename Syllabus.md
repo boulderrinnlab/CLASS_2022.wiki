@@ -23,6 +23,7 @@ Part II: [Exploring Encode Portal Video](https://www.youtube.com/watch?v=uY28v_5
 ### January 19: ENCODE / Class paper Journal club
 
 [ENCODE 3](https://www.nature.com/articles/s41586-020-2493-4)
+
 [CLASS paper](https://journals.plos.org/plosone/article/peerReview?id=10.1371/journal.pone.0237055)
 
 
