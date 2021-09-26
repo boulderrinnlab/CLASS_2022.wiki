@@ -36,3 +36,50 @@ Part II: [Exploring Encode Portal Video](https://www.youtube.com/watch?v=uY28v_5
 
 -*- [01_bash_in_data.Rmd](https://github.com/boulderrinnlab/CLASS_2022/blob/main/class_exeRcises/01_bashing_data.Rmd)
 
+
+### January 26: Downloading data from the internet
+
+
+-*- [02_downloading_data](https://github.com/boulderrinnlab/CLASS_2022/blob/main/class_exeRcises/02_downloading_data.Rmd)
+
+
+### January 28: Gitting git
+
+What is git bash and git bash background
+
+
+[Video introduction to git](https://youtu.be/EB7A69BnQ6s)
+
+
+
+[presentation slides](https://www.dropbox.com/s/9kd4e0pp9imja20/2021_git_intro_lecture.pdf?dl=0)
+
+
+
+[Video run through of 03_get_git.Rmd](https://youtu.be/XrR1QCg2HK4)
+
+-*- [03_gitting_git](https://github.com/boulderrinnlab/CLASS_2022/blob/main/class_exeRcises/03_gitting_git.Rmd)
+
+
+January 31: RStudio-viz and installing packages
+
+[Download VPN to connect with fiji-viz -- and instructions](https://oit.colorado.edu/services/network-internet-services/vpn/help/cisco-vpn)
+
+[link to Fiji R-viz](https://fiji-viz.colorado.edu/)
+
+-- https://fiji-viz.colorado.edu/
+
+[Video overview of R-viz / R-Studio > install.packages](https://youtu.be/5SnLzPKa8bM)
+
+
+[Video introduction to R](https://youtu.be/_p2pAzCefAY)
+
+
+[Slides introduction to R](https://www.dropbox.com/s/ttsvgw56le1uyya/Introduction%20to%20R.pdf?dl=0)
+ 
+
+-*- [data files for today's class ~ 1.3Gb](https://www.dropbox.com/sh/76etjxl10v2hcuc/AAAIk9a6aMhw8CvUtKlFnMn6a?dl=0)
+
+--- place these files in /Shares/rinn_class/data/CLASS_2021/students/data
+
+
