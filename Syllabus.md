@@ -117,13 +117,16 @@ What is git bash and git bash background
 
 Choose your own ChIP adventure. Use class above and the .Rmd file below to do a new run of your favorite protein!
 
--*- [06_test_run_NF-CORE_CHIPSEQ_pipeline](
+-*- [06_test_run_NF-CORE_CHIPSEQ_pipeline](https://github.com/boulderrinnlab/CLASS_2022/blob/main/class_exeRcises/06_test_run_NF-CORE_CHIPSEQ_pipeline.Rmd)
 
 
 ### February 11: Visualizing results our first ChIP-seq run!
 
+[Video IGV Visualization of NF-Core ChiPseq output files](https://youtu.be/faFIh351JHQ)
 
 
-#### February 14: Journal Club 
+### February 14: Journal Club 
 
+### February 16:
 
+### February 18:
