@@ -82,18 +82,19 @@ What is git bash and git bash background
 
 --- place these files in /scratch/Shares/rinnclass/<your_folder>
 
-### February 2: Flowing forward with nextflow
+### February 2: Flowing forward with nextflow (PART I)
 
 [Video introduction to Nextflow](https://youtu.be/Ess2hwYEzHQ)
 
 
 [Slides introduction to Nextflow](https://www.dropbox.com/s/ccu4ulfycxe9ksr/Introduction%20to%20Nextflow.pdf?dl=0)
 
-
 [video overview of 05_nextflow_install_$PATH_trial-design.Rmd](https://youtu.be/tNtAZ8wA6LU)
 
 
--*- [05_nextflow_install_$PATH_trial-design.Rmd]
+### February 4: Flowing forward with nextflow (PART II)
+
+-*- [05_nextflow_install_$PATH_trial-design.Rmd](
 
 
 
