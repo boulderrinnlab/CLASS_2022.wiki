@@ -91,11 +91,39 @@ What is git bash and git bash background
 
 [video overview of 05_nextflow_install_$PATH_trial-design.Rmd](https://youtu.be/tNtAZ8wA6LU)
 
+-*- [05_nextflow_install_$PATH_trial-design.Rmd](https://github.com/boulderrinnlab/CLASS_2022/blob/main/class_exeRcises/05_flowing_with_nextflow.Rmd)
+
 
 ### February 4: Flowing forward with nextflow (PART II)
 
--*- [05_nextflow_install_$PATH_trial-design.Rmd](
+-*- [05_nextflow_install_$PATH_trial-design.Rmd](https://github.com/boulderrinnlab/CLASS_2022/blob/main/class_exeRcises/05_flowing_with_nextflow.Rmd)
+
+### February 7: What is ChIP how does it work and what is the output
+
+[VIDEO: Exploring the Pipeline and output files](https://youtu.be/PNKxacY7JoU)
+
+[SLIDES: Exploring the Pipeline and output files](https://www.dropbox.com/s/oxfabspiw9fnj24/2021_Lecture_6_Data_Analysis_Pipeline.pdf?dl=0)
+
+*** Please read these papers for February 13th class ***
+
+[Chromatin environment, transcriptional regulation, and splicing distinguish lincRNAs and mRNAs](https://genome.cshlp.org/content/27/1/27.full.pdf)
+
+[Transposable elements reveal a stem cell-specific class of long noncoding RNAs](https://genomebiology.biomedcentral.com/articles/10.1186/gb-2012-13-11-r107)
+
+[Paper from 2020 class !](https://www.biorxiv.org/content/10.1101/2020.07.21.213603v1)
 
 
+### February 9: Fresh Nextflow Run for your favorite DBP. 
+
+Choose your own ChIP adventure. Use class above and the .Rmd file below to do a new run of your favorite protein!
+
+-*- [06_test_run_NF-CORE_CHIPSEQ_pipeline](
+
+
+### February 11: Visualizing results our first ChIP-seq run!
+
+
+
+#### February 14: Journal Club 
 
 
