@@ -80,6 +80,10 @@ January 31: RStudio-viz and installing packages
 
 -*- [data files for today's class ~ 1.3Gb](https://www.dropbox.com/sh/76etjxl10v2hcuc/AAAIk9a6aMhw8CvUtKlFnMn6a?dl=0)
 
---- place these files in /Shares/rinn_class/data/CLASS_2021/students/data
+--- place these files in /scratch/Shares/rinnclass/<your_folder>
+
+February 2:
+
+
 
 
