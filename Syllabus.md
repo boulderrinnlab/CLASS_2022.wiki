@@ -63,7 +63,7 @@ What is git bash and git bash background
 
 ### January 31: RStudio-viz and installing packages
 
-[04_installing_packages_reading_files](https://github.com/boulderrinnlab/CLASS_2022/blob/main/class_exeRcises/04_installing_packages_Reading_files.Rmd)
+-*- [04_installing_packages_reading_files](https://github.com/boulderrinnlab/CLASS_2022/blob/main/class_exeRcises/04_installing_packages_Reading_files.Rmd)
 
 [Download VPN to connect with fiji-viz -- and instructions](https://oit.colorado.edu/services/network-internet-services/vpn/help/cisco-vpn)
 
@@ -119,7 +119,7 @@ What is git bash and git bash background
 
 Choose your own ChIP adventure. Use class above and the .Rmd file below to do a new run of your favorite protein!
 
-[07_running_first_chip](https://github.com/boulderrinnlab/CLASS_2022/blob/main/class_exeRcises/07_run_chipseq.Rmd)
+-*- [07_running_first_chip](https://github.com/boulderrinnlab/CLASS_2022/blob/main/class_exeRcises/07_run_chipseq.Rmd)
 
 -*- [06_test_run_NF-CORE_CHIPSEQ_pipeline](https://github.com/boulderrinnlab/CLASS_2022/blob/main/class_exeRcises/06_test_run_NF-CORE_CHIPSEQ_pipeline.Rmd)
 
