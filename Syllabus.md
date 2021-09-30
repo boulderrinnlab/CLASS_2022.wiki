@@ -86,6 +86,8 @@ What is git bash and git bash background
 
 ### February 2: Flowing forward with nextflow (PART I)
 
+-*- [05_nextflow_install_$PATH.Rmd](https://github.com/boulderrinnlab/CLASS_2022/blob/main/class_exeRcises/05_flowing_with_nextflow.Rmd)
+
 [Video introduction to Nextflow](https://youtu.be/Ess2hwYEzHQ)
 
 
@@ -93,12 +95,10 @@ What is git bash and git bash background
 
 [video overview of 05_nextflow_install_$PATH_trial-design.Rmd](https://youtu.be/tNtAZ8wA6LU)
 
--*- [05_nextflow_install_$PATH.Rmd](https://github.com/boulderrinnlab/CLASS_2022/blob/main/class_exeRcises/05_flowing_with_nextflow.Rmd)
-
 
 ### February 4: Flowing forward with nextflow (PART II)
 
--*- [05_nextflow_install_$PATH_trial-design.Rmd](https://github.com/boulderrinnlab/CLASS_2022/blob/main/class_exeRcises/05_flowing_with_nextflow.Rmd)
+-*- [06_setting_up_NF_CORE_Chipseq_pipeline](https://github.com/boulderrinnlab/CLASS_2022/blob/main/class_exeRcises/06_setting_up_NF-CORE_CHIPSEQ_pipeline.Rmd)
 
 ### February 7: What is ChIP how does it work and what is the output
 
@@ -106,7 +106,7 @@ What is git bash and git bash background
 
 [SLIDES: Exploring the Pipeline and output files](https://www.dropbox.com/s/oxfabspiw9fnj24/2021_Lecture_6_Data_Analysis_Pipeline.pdf?dl=0)
 
-*** Please read these papers for February 13th class ***
+*** Please read these papers for February 14th class ***
 
 [Chromatin environment, transcriptional regulation, and splicing distinguish lincRNAs and mRNAs](https://genome.cshlp.org/content/27/1/27.full.pdf)
 
@@ -119,6 +119,8 @@ What is git bash and git bash background
 
 Choose your own ChIP adventure. Use class above and the .Rmd file below to do a new run of your favorite protein!
 
+[07_running_first_chip](https://github.com/boulderrinnlab/CLASS_2022/blob/main/class_exeRcises/07_run_chipseq.Rmd)
+
 -*- [06_test_run_NF-CORE_CHIPSEQ_pipeline](https://github.com/boulderrinnlab/CLASS_2022/blob/main/class_exeRcises/06_test_run_NF-CORE_CHIPSEQ_pipeline.Rmd)
 
 
@@ -126,6 +128,9 @@ Choose your own ChIP adventure. Use class above and the .Rmd file below to do a 
 
 [Video IGV Visualization of NF-Core ChiPseq output files](https://youtu.be/faFIh351JHQ)
 
+[download IGV for the next class on visualizing your results](https://software.broadinstitute.org/software/igv/download)
+
+[more reading on IGV browser](http://software.broadinstitute.org/software/igv/home)
 
 ### February 14: Journal Club 
 
