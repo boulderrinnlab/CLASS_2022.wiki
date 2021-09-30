@@ -63,6 +63,8 @@ What is git bash and git bash background
 
 ### January 31: RStudio-viz and installing packages
 
+[04_installing_packages_reading_files](https://github.com/boulderrinnlab/CLASS_2022/blob/main/class_exeRcises/04_installing_packages_Reading_files.Rmd)
+
 [Download VPN to connect with fiji-viz -- and instructions](https://oit.colorado.edu/services/network-internet-services/vpn/help/cisco-vpn)
 
 [link to Fiji R-viz](https://fiji-viz.colorado.edu/)
@@ -91,7 +93,7 @@ What is git bash and git bash background
 
 [video overview of 05_nextflow_install_$PATH_trial-design.Rmd](https://youtu.be/tNtAZ8wA6LU)
 
--*- [05_nextflow_install_$PATH_trial-design.Rmd](https://github.com/boulderrinnlab/CLASS_2022/blob/main/class_exeRcises/05_flowing_with_nextflow.Rmd)
+-*- [05_nextflow_install_$PATH.Rmd](https://github.com/boulderrinnlab/CLASS_2022/blob/main/class_exeRcises/05_flowing_with_nextflow.Rmd)
 
 
 ### February 4: Flowing forward with nextflow (PART II)
