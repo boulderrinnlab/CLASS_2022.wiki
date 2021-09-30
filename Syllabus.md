@@ -121,8 +121,6 @@ Choose your own ChIP adventure. Use class above and the .Rmd file below to do a 
 
 -*- [07_running_first_chip](https://github.com/boulderrinnlab/CLASS_2022/blob/main/class_exeRcises/07_run_chipseq.Rmd)
 
--*- [06_test_run_NF-CORE_CHIPSEQ_pipeline](https://github.com/boulderrinnlab/CLASS_2022/blob/main/class_exeRcises/06_test_run_NF-CORE_CHIPSEQ_pipeline.Rmd)
-
 
 ### February 11: Visualizing results our first ChIP-seq run!
 
