@@ -146,6 +146,8 @@ Choose your own ChIP adventure. Use class above and the .Rmd file below to do a 
 
 [Transposable elements reveal a stem cell-specific class of long noncoding RNAs](https://genomebiology.biomedcentral.com/articles/10.1186/gb-2012-13-11-r107)
 
-### February 16: 
+### February 16: Using R to format data for UCSC genome browser.
+
+
 
 ### February 18:
