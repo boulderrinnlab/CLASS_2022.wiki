@@ -7,9 +7,14 @@ Lecture slides:
 [Introduction lecture slides](https://www.lncrna.io/bchm-5631-lectures-info)
 
 
-### January 12: See Resources tab in wiki for things to download for next lecture. Class discussion of student current projects, learning goals and objectives.
+### January 12: Download and install software and resources needed for class.
 
 [Let's get our gear set up](https://github.com/boulderrinnlab/CLASS_2022/wiki/Resources-to-install-for-class)
+
+
+Class discussion of student current projects, learning goals and objectives.
+
+
 
 ### January 14: Encode history and access
 [Encode Historical overview Lecture Video](https://www.youtube.com/watch?v=VcUlPD1oh7I)
@@ -17,6 +22,13 @@ Lecture slides:
 [Lecture Slides](https://www.dropbox.com/s/nppaafzpnrjyhyp/lecture_2_encode.pdf?dl=0)
 
 Part II: [Exploring Encode Portal Video](https://www.youtube.com/watch?v=uY28v_5wets)
+
+
+Please read these papers for January 19th class.
+
+[ENCODE 3](https://www.nature.com/articles/s41586-020-2493-4)
+
+[CLASS paper](https://journals.plos.org/plosone/article/peerReview?id=10.1371/journal.pone.0237055)
 
 ### January 17: No class MLK day
 
@@ -112,8 +124,6 @@ What is git bash and git bash background
 
 [Transposable elements reveal a stem cell-specific class of long noncoding RNAs](https://genomebiology.biomedcentral.com/articles/10.1186/gb-2012-13-11-r107)
 
-[Paper from 2020 class !](https://www.biorxiv.org/content/10.1101/2020.07.21.213603v1)
-
 
 ### February 9: Fresh Nextflow Run for your favorite DBP. 
 
@@ -132,6 +142,10 @@ Choose your own ChIP adventure. Use class above and the .Rmd file below to do a 
 
 ### February 14: Journal Club 
 
-### February 16:
+[Chromatin environment, transcriptional regulation, and splicing distinguish lincRNAs and mRNAs](https://genome.cshlp.org/content/27/1/27.full.pdf)
+
+[Transposable elements reveal a stem cell-specific class of long noncoding RNAs](https://genomebiology.biomedcentral.com/articles/10.1186/gb-2012-13-11-r107)
+
+### February 16: 
 
 ### February 18:
