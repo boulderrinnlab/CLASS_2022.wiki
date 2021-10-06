@@ -148,6 +148,17 @@ Choose your own ChIP adventure. Use class above and the .Rmd file below to do a 
 
 ### February 16: Using R to format data for UCSC genome browser.
 
+-*-[08_formating_data_for_UCSC_browser](https://github.com/boulderrinnlab/CLASS_2022/blob/main/class_exeRcises/08_formating_data_for_UCSC_browser.Rmd)
 
 
-### February 18:
+### February 18: IRanges and GRanges
+
+-*-[Iranges_Granges](https://github.com/boulderrinnlab/CLASS_2022/blob/main/class_exeRcises/09_Iranges_Granges.Rmd)
+
+### February 21:
+
+### February 23:
+
+### February 25:
+
+### February 28:
