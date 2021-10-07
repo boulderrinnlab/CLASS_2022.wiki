@@ -153,9 +153,11 @@ Choose your own ChIP adventure. Use class above and the .Rmd file below to do a 
 
 ### February 18: IRanges and GRanges
 
--*-[Iranges_Granges](https://github.com/boulderrinnlab/CLASS_2022/blob/main/class_exeRcises/09_Iranges_Granges.Rmd)
+-*-[09_Iranges_Granges](https://github.com/boulderrinnlab/CLASS_2022/blob/main/class_exeRcises/09_Iranges_Granges.Rmd)
 
-### February 21:
+### February 21: The genome in ranges.
+
+-*-[10_genome_features_ranges](https://github.com/boulderrinnlab/CLASS_2022/blob/main/class_exeRcises/10_genome_features_ranges.Rmd)
 
 ### February 23:
 
