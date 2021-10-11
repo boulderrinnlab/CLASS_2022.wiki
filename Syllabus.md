@@ -205,15 +205,29 @@ Choose your own ChIP adventure. Use class above and the .Rmd file below to do a 
 
 [video overview of promoter binding profile meta plots](https://youtu.be/Z4Z7MXV3kkg)
 
--*- [15_meta_plots]()
+-*- [15_meta_plots](https://github.com/boulderrinnlab/CLASS_2022/blob/main/class_exeRcises/16_meta_plots.Rmd)
 
-### March 11:
+### March 11: Intuitive Statistics 
 
-### March 14:
+[Video overview of intuitive statistical principles](https://youtu.be/TD9KrH79RzQ)
 
-### March 16:
+[SLides for Intuitive Statistics](https://www.dropbox.com/s/r0yk1hs6an2rgjh/Lecture_Permuation_false_discovery.pdf?dl=0)
 
-### March 18:
+--- continue 16_metaplots.Rmd
+
+### March 14: RNAseq Part I
+
+??? TODO intro class 
+
+-*- [17_Rnaseq_part_I.Rmd](https://github.com/boulderrinnlab/CLASS_2022/blob/main/class_exeRcises/17_Rnaseq_part_I.Rmd)
+
+### March 16: RNAseq Part II (running pipeline)
+
+-*- [18_Rnaseq_part_II.Rmd](https://github.com/boulderrinnlab/CLASS_2022/blob/main/class_exeRcises/18_Rnaseq_part_II.Rmd)
+
+### March 18: Rnaseq Part III (Differential Expression DeSeq2)
+
+-*- [19_Rnaseq_part_III](https://github.com/boulderrinnlab/CLASS_2022/blob/main/class_exeRcises/19_rnase_diff_expression.Rmd)
 
 ### March 21: Spring Break
 
@@ -221,5 +235,7 @@ Choose your own ChIP adventure. Use class above and the .Rmd file below to do a 
 
 ### March 25: Spring Break
 
+### March 28: Binding versus expression
 
+-*- [20_binding_vs_expression](https://github.com/boulderrinnlab/CLASS_2022/blob/main/class_exeRcises/20_binding_versus_expression.Rmd)
 
