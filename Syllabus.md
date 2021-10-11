@@ -118,11 +118,7 @@ What is git bash and git bash background
 
 [SLIDES: Exploring the Pipeline and output files](https://www.dropbox.com/s/oxfabspiw9fnj24/2021_Lecture_6_Data_Analysis_Pipeline.pdf?dl=0)
 
-*** Please read these papers for February 14th class ***
 
-[Chromatin environment, transcriptional regulation, and splicing distinguish lincRNAs and mRNAs](https://genome.cshlp.org/content/27/1/27.full.pdf)
-
-[Transposable elements reveal a stem cell-specific class of long noncoding RNAs](https://genomebiology.biomedcentral.com/articles/10.1186/gb-2012-13-11-r107)
 
 
 ### February 9: Fresh Nextflow Run for your favorite DBP. 
@@ -131,6 +127,11 @@ Choose your own ChIP adventure. Use class above and the .Rmd file below to do a 
 
 -*- [07_running_first_chip](https://github.com/boulderrinnlab/CLASS_2022/blob/main/class_exeRcises/07_run_chipseq.Rmd)
 
+[VIDEO: Exploring the Pipeline and output files](https://youtu.be/PNKxacY7JoU)
+
+[SLIDES: Exploring the Pipeline and output files](https://www.dropbox.com/s/oxfabspiw9fnj24/2021_Lecture_6_Data_Analysis_Pipeline.pdf?dl=0)
+
+*** Prepare to present your chip results on February 16th ***
 
 ### February 11: Visualizing results our first ChIP-seq run!
 
@@ -140,16 +141,19 @@ Choose your own ChIP adventure. Use class above and the .Rmd file below to do a 
 
 [more reading on IGV browser](http://software.broadinstitute.org/software/igv/home)
 
-### February 14: Journal Club 
+### February 14: Using R to format data for UCSC genome browser.
+
+-*-[08_formating_data_for_UCSC_browser](https://github.com/boulderrinnlab/CLASS_2022/blob/main/class_exeRcises/08_formating_data_for_UCSC_browser.Rmd)
+
+[Video overview of UCSC Genome Browser - basics to custom tracks](https://youtu.be/8wQbAvVCunA)
+
+### February 16: Student ChiPseq presentations
+
+*** Please read these papers for February 28th class ***
 
 [Chromatin environment, transcriptional regulation, and splicing distinguish lincRNAs and mRNAs](https://genome.cshlp.org/content/27/1/27.full.pdf)
 
 [Transposable elements reveal a stem cell-specific class of long noncoding RNAs](https://genomebiology.biomedcentral.com/articles/10.1186/gb-2012-13-11-r107)
-
-### February 16: Using R to format data for UCSC genome browser.
-
--*-[08_formating_data_for_UCSC_browser](https://github.com/boulderrinnlab/CLASS_2022/blob/main/class_exeRcises/08_formating_data_for_UCSC_browser.Rmd)
-
 
 ### February 18: IRanges and GRanges
 
@@ -159,8 +163,43 @@ Choose your own ChIP adventure. Use class above and the .Rmd file below to do a 
 
 -*-[10_genome_features_ranges](https://github.com/boulderrinnlab/CLASS_2022/blob/main/class_exeRcises/10_genome_features_ranges.Rmd)
 
-### February 23:
+### February 23: Functions in R -- finding overlaps in ChIPseq replicates.
 
-### February 25:
+-*- [11_R_functions](https://github.com/boulderrinnlab/CLASS_2022/blob/main/class_exeRcises/11_R_functions.Rmd)
 
-### February 28:
+[Video overview of 11_R_functions_consensus_peaks](https://youtu.be/gV1UGCQAKwk)
+
+### February 25: Create consensus peaks for all replicates
+
+-*- [12_creating_consensus_peaks](https://github.com/boulderrinnlab/CLASS_2022/blob/main/class_exeRcises/12_creating_consensus_peaks.Rmd)
+
+### February 28: Journal club
+
+[Chromatin environment, transcriptional regulation, and splicing distinguish lincRNAs and mRNAs](https://genome.cshlp.org/content/27/1/27.full.pdf)
+
+[Transposable elements reveal a stem cell-specific class of long noncoding RNAs](https://genomebiology.biomedcentral.com/articles/10.1186/gb-2012-13-11-r107)
+
+### March 2: 
+
+### March 4: 
+
+### March 7:
+
+### March 9:
+
+### March 11:
+
+### March 14:
+
+### March 16:
+
+### March 18:
+
+### March 21: Spring Break
+
+### March 23: Spring Break
+
+### March 25: Spring Break
+
+
+
