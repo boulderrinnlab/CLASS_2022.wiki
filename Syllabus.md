@@ -179,13 +179,33 @@ Choose your own ChIP adventure. Use class above and the .Rmd file below to do a 
 
 [Transposable elements reveal a stem cell-specific class of long noncoding RNAs](https://genomebiology.biomedcentral.com/articles/10.1186/gb-2012-13-11-r107)
 
-### March 2: 
+### March 2: What features of the genome overlap our DBPs?
 
-### March 4: 
+#### What exactly are all of these DBPs?
 
-### March 7:
+[Class video DNA binding proteins, their motifs and meta-properties](https://youtu.be/_FzdTR57TsI)
 
-### March 9:
+[Class slides](https://www.dropbox.com/s/a8oo6bn2o93jxe2/14_2_slides_dbp_meta_analysis.pdf?dl=0)
+
+-*- [13_ChIP_peak_features](https://github.com/boulderrinnlab/CLASS_2022/blob/main/class_exeRcises/13_ChiP_peak_features.Rmd)
+
+### March 4:  Plotting in R part I.
+
+[Video overview of plotting in R](https://youtu.be/yN3RIj5IJZw)
+
+-*- [14_plotting_in_r_I](https://github.com/boulderrinnlab/CLASS_2022/blob/main/class_exeRcises/14_plotting_R_part_I.Rmd)
+
+### March 7: Hierarchical clustering of data
+
+[video overview of global clustering](https://youtu.be/PPTsTReg8yg)
+
+-*- [15_clustering](https://github.com/boulderrinnlab/CLASS_2022/blob/main/class_exeRcises/15_clustering.Rmd)
+
+### March 9: ExploRing Data in R part IV : getting meta with promoter profile plots
+
+[video overview of promoter binding profile meta plots](https://youtu.be/Z4Z7MXV3kkg)
+
+-*- [15_meta_plots]()
 
 ### March 11:
 
