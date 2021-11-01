@@ -205,7 +205,7 @@ Choose your own ChIP adventure. Use class above and the .Rmd file below to do a 
 
 [video overview of promoter binding profile meta plots](https://youtu.be/Z4Z7MXV3kkg)
 
--*- [15_meta_plots](https://github.com/boulderrinnlab/CLASS_2022/blob/main/class_exeRcises/16_meta_plots.Rmd)
+-*- [16_meta_plots](https://github.com/boulderrinnlab/CLASS_2022/blob/main/class_exeRcises/16_meta_plots.Rmd)
 
 ### March 11: Intuitive Statistics 
 
