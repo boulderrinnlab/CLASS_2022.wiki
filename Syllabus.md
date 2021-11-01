@@ -239,3 +239,42 @@ Choose your own ChIP adventure. Use class above and the .Rmd file below to do a 
 
 -*- [20_binding_vs_expression](https://github.com/boulderrinnlab/CLASS_2022/blob/main/class_exeRcises/20_binding_versus_expression.Rmd)
 
+### March 30: Outline next analyses, catchup time.
+
+### April 1: 
+
+
+### April 4:
+
+
+### April 6:
+
+
+### April 8:
+
+
+### April 11:
+
+
+### April 13:
+
+
+### April 15: [X.RMD]() Knitting and compiling code.
+
+*** Organize figures and results to make a presentation for April 25
+
+
+### April 18: organize figures and results
+
+
+### April 20: organize figures and results
+
+
+### April 22: organize figures and results
+
+
+### April 25: Class Presentations
+
+
+### April 27: Code/repository clean up.
+
