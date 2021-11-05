@@ -195,19 +195,26 @@ Choose your own ChIP adventure. Use class above and the .Rmd file below to do a 
 
 -*- [14_plotting_in_r_I](https://github.com/boulderrinnlab/CLASS_2022/blob/main/class_exeRcises/14_plotting_R_part_I.Rmd)
 
-### March 7: Hierarchical clustering of data
+### March 7: Plotting in R part II: Our data in ranges
+
+-*- [14_2_plotting_our_data_in_GRanges.Rmd](https://github.com/boulderrinnlab/CLASS_2022/blob/main/class_exeRcises/14_2_plotting_our_data_in_GRanges.Rmd)
+
+
+
+
+### March 9: Hierarchical clustering of data
 
 [video overview of global clustering](https://youtu.be/PPTsTReg8yg)
 
 -*- [15_clustering](https://github.com/boulderrinnlab/CLASS_2022/blob/main/class_exeRcises/15_clustering.Rmd)
 
-### March 9: ExploRing Data in R part IV : getting meta with promoter profile plots
+### March 11: ExploRing Data in R part IV : getting meta with promoter profile plots
 
 [video overview of promoter binding profile meta plots](https://youtu.be/Z4Z7MXV3kkg)
 
 -*- [16_meta_plots](https://github.com/boulderrinnlab/CLASS_2022/blob/main/class_exeRcises/16_meta_plots.Rmd)
 
-### March 11: Intuitive Statistics 
+### March 14: Intuitive Statistics 
 
 [Video overview of intuitive statistical principles](https://youtu.be/TD9KrH79RzQ)
 
@@ -215,19 +222,16 @@ Choose your own ChIP adventure. Use class above and the .Rmd file below to do a 
 
 --- continue 16_metaplots.Rmd
 
-### March 14: RNAseq Part I
+### March 16: RNAseq Part I
 
 ??? TODO intro class 
 
 -*- [17_Rnaseq_part_I.Rmd](https://github.com/boulderrinnlab/CLASS_2022/blob/main/class_exeRcises/17_Rnaseq_part_I.Rmd)
 
-### March 16: RNAseq Part II (running pipeline)
+### March 18: RNAseq Part II (running pipeline)
 
 -*- [18_Rnaseq_part_II.Rmd](https://github.com/boulderrinnlab/CLASS_2022/blob/main/class_exeRcises/18_Rnaseq_part_II.Rmd)
 
-### March 18: Rnaseq Part III (Differential Expression DeSeq2)
-
--*- [19_Rnaseq_part_III](https://github.com/boulderrinnlab/CLASS_2022/blob/main/class_exeRcises/19_rnase_diff_expression.Rmd)
 
 ### March 21: Spring Break
 
@@ -235,13 +239,16 @@ Choose your own ChIP adventure. Use class above and the .Rmd file below to do a 
 
 ### March 25: Spring Break
 
-### March 28: Binding versus expression
+### March 28: Rnaseq Part III (Differential Expression DeSeq2)
+
+-*- [19_Rnaseq_part_III](https://github.com/boulderrinnlab/CLASS_2022/blob/main/class_exeRcises/19_rnase_diff_expression.Rmd)
+
+
+### March 30: Binding versus expression
 
 -*- [20_binding_vs_expression](https://github.com/boulderrinnlab/CLASS_2022/blob/main/class_exeRcises/20_binding_versus_expression.Rmd)
 
-### March 30: Outline next analyses, catchup time.
-
-### April 1: 
+### April 1: Outline next analyses, catchup time.
 
 
 ### April 4:
