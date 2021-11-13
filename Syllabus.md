@@ -226,7 +226,7 @@ Choose your own ChIP adventure. Use class above and the .Rmd file below to do a 
 
 ??? TODO intro class 
 
--*- [17_Rnaseq_part_I.Rmd](https://github.com/boulderrinnlab/CLASS_2022/blob/main/class_exeRcises/17_Rnaseq_part_I.Rmd)
+-*- [17_API_to_RNAseq_I.Rmd](https://github.com/boulderrinnlab/CLASS_2022/blob/main/class_exeRcises/17_API_to_RNAseq.Rmd)
 
 ### March 18: RNAseq Part II (running pipeline)
 
