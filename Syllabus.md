@@ -41,6 +41,12 @@ Please read these papers for January 19th class.
 
 ### January 21: Welcome to FIJI lecture by Matt
 
+[Example-filled Git repo](https://biof-git.colorado.edu/jode5573/fiji-examples) 
+
+[Fiji user guide and other documentation](https://bit.colorado.edu/biofrontiers-computing/fiji/fiji-user-guide/)
+
+[Fiji tutorials and videos](https://bit.colorado.edu/biofrontiers-computing/workshops/)
+
 
 ### January 24 #!bin_bash_in_data
 [Video run through of 01_bash_in_data](https://youtu.be/0dJ5VU00tiQ)
