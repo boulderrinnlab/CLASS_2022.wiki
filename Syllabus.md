@@ -102,7 +102,10 @@ What is git bash and git bash background
 
 --- place these files in /scratch/Shares/rinnclass/<your_folder>
 
-### February 2: Flowing forward with nextflow (PART I)
+### February 2: Make sure everyone is on same page with Git, Fiji-Viz & R-studio
+
+
+### February 4: Flowing forward with nextflow (PART I)
 
 -*- [05_nextflow_install_$PATH.Rmd](https://github.com/boulderrinnlab/CLASS_2022/blob/main/class_exeRcises/05_flowing_with_nextflow.Rmd)
 
@@ -114,32 +117,35 @@ What is git bash and git bash background
 [video overview of 05_nextflow_install_$PATH_trial-design.Rmd](https://youtu.be/tNtAZ8wA6LU)
 
 
-### February 4: Flowing forward with nextflow (PART II)
+### February 7: Flowing forward with nextflow (PART II)
 
 -*- [06_setting_up_NF_CORE_Chipseq_pipeline](https://github.com/boulderrinnlab/CLASS_2022/blob/main/class_exeRcises/06_setting_up_NF-CORE_CHIPSEQ_pipeline.Rmd)
 
-### February 7: What is ChIP how does it work and what is the output
-
-[VIDEO: Exploring the Pipeline and output files](https://youtu.be/PNKxacY7JoU)
-
-[SLIDES: Exploring the Pipeline and output files](https://www.dropbox.com/s/oxfabspiw9fnj24/2021_Lecture_6_Data_Analysis_Pipeline.pdf?dl=0)
-
-
-
-
-### February 9: Fresh Nextflow Run for your favorite DBP. 
-
-Choose your own ChIP adventure. Use class above and the .Rmd file below to do a new run of your favorite protein!
+### February 9: Run NF_core chipseq on Polr2a
 
 -*- [07_running_first_chip](https://github.com/boulderrinnlab/CLASS_2022/blob/main/class_exeRcises/07_run_chipseq.Rmd)
 
+
+### February 11: Trouble shoot nf_core run and describe output files
+
+What is ChIP how does it work and what is the output
+
 [VIDEO: Exploring the Pipeline and output files](https://youtu.be/PNKxacY7JoU)
 
 [SLIDES: Exploring the Pipeline and output files](https://www.dropbox.com/s/oxfabspiw9fnj24/2021_Lecture_6_Data_Analysis_Pipeline.pdf?dl=0)
 
-*** Prepare to present your chip results on February 16th ***
 
-### February 11: Visualizing results our first ChIP-seq run!
+### February 14: Analyze NF_core chipseq output files
+
+Choose your own ChIP adventure. Use class above and the .Rmd file below to do a new run of your favorite protein!
+
+*** Move into groups to decide on next DBPs to run on NF_Core chipseq
+
+*** Fresh NF_core chipseq run in groups 
+
+*** Plan to present results on Feb 23 (quality scores, fingerplot, binding preferences etc).
+
+### February 16: IGV visualization and types of analyses to present 
 
 [Video IGV Visualization of NF-Core ChiPseq output files](https://youtu.be/faFIh351JHQ)
 
@@ -147,45 +153,50 @@ Choose your own ChIP adventure. Use class above and the .Rmd file below to do a 
 
 [more reading on IGV browser](http://software.broadinstitute.org/software/igv/home)
 
-### February 14: Using R to format data for UCSC genome browser.
+### February 18: David Page Lecture
+
+Butcher Auditorium (JSCBB A115) or
+Zoom: https://cuboulder.zoom.us/j/97370826284
+
+
+### February 21: Using R to format data for UCSC genome browser.
 
 -*-[08_formating_data_for_UCSC_browser](https://github.com/boulderrinnlab/CLASS_2022/blob/main/class_exeRcises/08_formating_data_for_UCSC_browser.Rmd)
 
 [Video overview of UCSC Genome Browser - basics to custom tracks](https://youtu.be/8wQbAvVCunA)
 
-### February 16: Student ChiPseq presentations
+### February 23: Student ChiPseq presentations
 
-*** Please read these papers for February 28th class ***
 
-[Chromatin environment, transcriptional regulation, and splicing distinguish lincRNAs and mRNAs](https://genome.cshlp.org/content/27/1/27.full.pdf)
-
-[Transposable elements reveal a stem cell-specific class of long noncoding RNAs](https://genomebiology.biomedcentral.com/articles/10.1186/gb-2012-13-11-r107)
-
-### February 18: IRanges and GRanges
+### February 25: IRanges and GRanges
 
 -*-[09_Iranges_Granges](https://github.com/boulderrinnlab/CLASS_2022/blob/main/class_exeRcises/09_Iranges_Granges.Rmd)
 
-### February 21: The genome in ranges.
+
+### February 28: The genome in ranges.
 
 -*-[10_genome_features_ranges](https://github.com/boulderrinnlab/CLASS_2022/blob/main/class_exeRcises/10_genome_features_ranges.Rmd)
 
-### February 23: Functions in R -- finding overlaps in ChIPseq replicates.
+
+### March 2: Functions in R -- finding overlaps in ChIPseq replicates.
 
 -*- [11_R_functions](https://github.com/boulderrinnlab/CLASS_2022/blob/main/class_exeRcises/11_R_functions.Rmd)
 
 [Video overview of 11_R_functions_consensus_peaks](https://youtu.be/gV1UGCQAKwk)
 
-### February 25: Create consensus peaks for all replicates
+
+### March 4: Create consensus peaks for all replicates
 
 -*- [12_creating_consensus_peaks](https://github.com/boulderrinnlab/CLASS_2022/blob/main/class_exeRcises/12_creating_consensus_peaks.Rmd)
 
-### February 28: Journal club
+*** Please read these papers for March 9th class ***
 
 [Chromatin environment, transcriptional regulation, and splicing distinguish lincRNAs and mRNAs](https://genome.cshlp.org/content/27/1/27.full.pdf)
 
-[Transposable elements reveal a stem cell-specific class of long noncoding RNAs](https://genomebiology.biomedcentral.com/articles/10.1186/gb-2012-13-11-r107)
+[High-throughput functional analysis of lncRNA core promoters elucidates rules governing tissue specificity](https://genome.cshlp.org/content/29/3/344.short)
 
-### March 2: What features of the genome overlap our DBPs?
+
+### March 7: What features of the genome overlap our DBPs?
 
 #### What exactly are all of these DBPs?
 
@@ -193,51 +204,35 @@ Choose your own ChIP adventure. Use class above and the .Rmd file below to do a 
 
 [Class slides](https://www.dropbox.com/s/a8oo6bn2o93jxe2/14_2_slides_dbp_meta_analysis.pdf?dl=0)
 
+
+### March 9th: Journal club
+
+[Chromatin environment, transcriptional regulation, and splicing distinguish lincRNAs and mRNAs](https://genome.cshlp.org/content/27/1/27.full.pdf)
+
+[High-throughput functional analysis of lncRNA core promoters elucidates rules governing tissue specificity](https://genome.cshlp.org/content/29/3/344.short)
+
+### March 11th: Genomic features of DNA binding 
+
 -*- [13_ChIP_peak_features](https://github.com/boulderrinnlab/CLASS_2022/blob/main/class_exeRcises/13_ChiP_peak_features.Rmd)
 
-### March 4:  Plotting in R part I.
+
+### March 14th: Plotting in R part I.
 
 [Video overview of plotting in R](https://youtu.be/yN3RIj5IJZw)
 
 -*- [14_plotting_in_r_I](https://github.com/boulderrinnlab/CLASS_2022/blob/main/class_exeRcises/14_plotting_R_part_I.Rmd)
 
-### March 7: Plotting in R part II: Our data in ranges
+
+### March 16: Plotting in R part II: Our data in ranges
 
 -*- [14_2_plotting_our_data_in_GRanges.Rmd](https://github.com/boulderrinnlab/CLASS_2022/blob/main/class_exeRcises/14_2_plotting_our_data_in_GRanges.Rmd)
 
 
-
-
-### March 9: Hierarchical clustering of data
+### March 18: Hierarchical clustering of data
 
 [video overview of global clustering](https://youtu.be/PPTsTReg8yg)
 
 -*- [15_clustering](https://github.com/boulderrinnlab/CLASS_2022/blob/main/class_exeRcises/15_clustering.Rmd)
-
-### March 11: ExploRing Data in R part IV : getting meta with promoter profile plots
-
-[video overview of promoter binding profile meta plots](https://youtu.be/Z4Z7MXV3kkg)
-
--*- [16_meta_plots](https://github.com/boulderrinnlab/CLASS_2022/blob/main/class_exeRcises/16_meta_plots.Rmd)
-
-### March 14: Intuitive Statistics 
-
-[Video overview of intuitive statistical principles](https://youtu.be/TD9KrH79RzQ)
-
-[SLides for Intuitive Statistics](https://www.dropbox.com/s/r0yk1hs6an2rgjh/Lecture_Permuation_false_discovery.pdf?dl=0)
-
---- continue 16_metaplots.Rmd
-
-### March 16: RNAseq Part I
-
-??? TODO intro class 
-
--*- [17_API_to_RNAseq_I.Rmd](https://github.com/boulderrinnlab/CLASS_2022/blob/main/class_exeRcises/17_API_to_RNAseq.Rmd)
-
-### March 18: RNAseq Part II (running pipeline)
-
--*- [18_Rnaseq_part_II.Rmd](https://github.com/boulderrinnlab/CLASS_2022/blob/main/class_exeRcises/18_Rnaseq_part_II.Rmd)
-
 
 ### March 21: Spring Break
 
@@ -245,32 +240,46 @@ Choose your own ChIP adventure. Use class above and the .Rmd file below to do a 
 
 ### March 25: Spring Break
 
-### March 28: Rnaseq Part III (Differential Expression DeSeq2)
+
+### March 28: ExploRing Data in R part IV : getting meta with promoter profile plots
+
+[video overview of promoter binding profile meta plots](https://youtu.be/Z4Z7MXV3kkg)
+
+-*- [16_meta_plots](https://github.com/boulderrinnlab/CLASS_2022/blob/main/class_exeRcises/16_meta_plots.Rmd)
+
+
+### March 30: Intuitive Statistics 
+
+[Video overview of intuitive statistical principles](https://youtu.be/TD9KrH79RzQ)
+
+[SLides for Intuitive Statistics](https://www.dropbox.com/s/r0yk1hs6an2rgjh/Lecture_Permuation_false_discovery.pdf?dl=0)
+
+--- continue 16_metaplots.Rmd
+
+### April 1st: RNAseq Part I
+
+??? TODO intro class 
+
+-*- [17_API_to_RNAseq_I.Rmd](https://github.com/boulderrinnlab/CLASS_2022/blob/main/class_exeRcises/17_API_to_RNAseq.Rmd)
+
+### April 4th: RNAseq Part II (running pipeline)
+
+-*- [18_Rnaseq_part_II.Rmd](https://github.com/boulderrinnlab/CLASS_2022/blob/main/class_exeRcises/18_Rnaseq_part_II.Rmd)
+
+
+### April 6th: Rnaseq Part III (Differential Expression DeSeq2)
 
 -*- [19_Rnaseq_part_III](https://github.com/boulderrinnlab/CLASS_2022/blob/main/class_exeRcises/19_rnase_diff_expression.Rmd)
 
 
-### March 30: Binding versus expression
+### April 8th: Finalize RNAseq section (in case the above take more time)
+
+
+### April 11th: Binding versus expression
 
 -*- [20_binding_vs_expression](https://github.com/boulderrinnlab/CLASS_2022/blob/main/class_exeRcises/20_binding_versus_expression.Rmd)
 
-### April 1: Outline next analyses, catchup time.
-
-
-### April 4:
-
-
-### April 6:
-
-
-### April 8:
-
-
-### April 11:
-
-
-### April 13:
-
+### April 13th: Outline next analyses, catchup time.
 
 ### April 15: [X.RMD]() Knitting and compiling code.
 
