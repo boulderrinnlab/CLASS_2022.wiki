@@ -178,25 +178,30 @@ Zoom: https://cuboulder.zoom.us/j/97370826284
 -*-[10_genome_features_ranges](https://github.com/boulderrinnlab/CLASS_2022/blob/main/class_exeRcises/10_genome_features_ranges.Rmd)
 
 
-### March 2: Functions in R -- finding overlaps in ChIPseq replicates.
+### March 2: he genome in ranges.
+
+-*-[10_genome_features_ranges](https://github.com/boulderrinnlab/CLASS_2022/blob/main/class_exeRcises/10_genome_features_ranges.Rmd)
+
+
+### March 4: Functions in R -- finding overlaps in ChIPseq replicates.
 
 -*- [11_R_functions](https://github.com/boulderrinnlab/CLASS_2022/blob/main/class_exeRcises/11_R_functions.Rmd)
 
 [Video overview of 11_R_functions_consensus_peaks](https://youtu.be/gV1UGCQAKwk)
 
-
-### March 4: Create consensus peaks for all replicates
-
--*- [12_creating_consensus_peaks](https://github.com/boulderrinnlab/CLASS_2022/blob/main/class_exeRcises/12_creating_consensus_peaks.Rmd)
-
-*** Please read these papers for March 9th class ***
+*** Please read these papers for March 14th class ***
 
 [Chromatin environment, transcriptional regulation, and splicing distinguish lincRNAs and mRNAs](https://genome.cshlp.org/content/27/1/27.full.pdf)
 
 [High-throughput functional analysis of lncRNA core promoters elucidates rules governing tissue specificity](https://genome.cshlp.org/content/29/3/344.short)
 
 
-### March 7: What features of the genome overlap our DBPs?
+### March 7: Create consensus peaks for all replicates
+
+-*- [12_creating_consensus_peaks](https://github.com/boulderrinnlab/CLASS_2022/blob/main/class_exeRcises/12_creating_consensus_peaks.Rmd)
+
+
+### March 9th: What features of the genome overlap our DBPs?
 
 #### What exactly are all of these DBPs?
 
@@ -205,34 +210,27 @@ Zoom: https://cuboulder.zoom.us/j/97370826284
 [Class slides](https://www.dropbox.com/s/a8oo6bn2o93jxe2/14_2_slides_dbp_meta_analysis.pdf?dl=0)
 
 
-### March 9th: Journal club
-
-[Chromatin environment, transcriptional regulation, and splicing distinguish lincRNAs and mRNAs](https://genome.cshlp.org/content/27/1/27.full.pdf)
-
-[High-throughput functional analysis of lncRNA core promoters elucidates rules governing tissue specificity](https://genome.cshlp.org/content/29/3/344.short)
-
 ### March 11th: Genomic features of DNA binding 
 
 -*- [13_ChIP_peak_features](https://github.com/boulderrinnlab/CLASS_2022/blob/main/class_exeRcises/13_ChiP_peak_features.Rmd)
 
 
-### March 14th: Plotting in R part I.
+### March 14th: Journal club
+
+[Chromatin environment, transcriptional regulation, and splicing distinguish lincRNAs and mRNAs](https://genome.cshlp.org/content/27/1/27.full.pdf)
+
+[High-throughput functional analysis of lncRNA core promoters elucidates rules governing tissue specificity](https://genome.cshlp.org/content/29/3/344.short)
+
+### March 16: Plotting in R part I.
 
 [Video overview of plotting in R](https://youtu.be/yN3RIj5IJZw)
 
 -*- [14_plotting_in_r_I](https://github.com/boulderrinnlab/CLASS_2022/blob/main/class_exeRcises/14_plotting_R_part_I.Rmd)
 
 
-### March 16: Plotting in R part II: Our data in ranges
+### March 18: Plotting in R part II: Our data in ranges
 
 -*- [14_2_plotting_our_data_in_GRanges.Rmd](https://github.com/boulderrinnlab/CLASS_2022/blob/main/class_exeRcises/14_2_plotting_our_data_in_GRanges.Rmd)
-
-
-### March 18: Hierarchical clustering of data
-
-[video overview of global clustering](https://youtu.be/PPTsTReg8yg)
-
--*- [15_clustering](https://github.com/boulderrinnlab/CLASS_2022/blob/main/class_exeRcises/15_clustering.Rmd)
 
 ### March 21: Spring Break
 
@@ -241,14 +239,21 @@ Zoom: https://cuboulder.zoom.us/j/97370826284
 ### March 25: Spring Break
 
 
-### March 28: ExploRing Data in R part IV : getting meta with promoter profile plots
+### March 28: Hierarchical clustering of data
+
+[video overview of global clustering](https://youtu.be/PPTsTReg8yg)
+
+-*- [15_clustering](https://github.com/boulderrinnlab/CLASS_2022/blob/main/class_exeRcises/15_clustering.Rmd)
+
+
+### March 30: ExploRing Data in R part IV : getting meta with promoter profile plots
 
 [video overview of promoter binding profile meta plots](https://youtu.be/Z4Z7MXV3kkg)
 
 -*- [16_meta_plots](https://github.com/boulderrinnlab/CLASS_2022/blob/main/class_exeRcises/16_meta_plots.Rmd)
 
 
-### March 30: Intuitive Statistics 
+### April 1st: Intuitive Statistics 
 
 [Video overview of intuitive statistical principles](https://youtu.be/TD9KrH79RzQ)
 
@@ -256,37 +261,38 @@ Zoom: https://cuboulder.zoom.us/j/97370826284
 
 --- continue 16_metaplots.Rmd
 
-### April 1st: RNAseq Part I
+
+### April 4th: RNAseq Part I
 
 ??? TODO intro class 
 
 -*- [17_API_to_RNAseq_I.Rmd](https://github.com/boulderrinnlab/CLASS_2022/blob/main/class_exeRcises/17_API_to_RNAseq.Rmd)
 
-### April 4th: RNAseq Part II (running pipeline)
+
+### April 6th: RNAseq Part II (running pipeline)
 
 -*- [18_Rnaseq_part_II.Rmd](https://github.com/boulderrinnlab/CLASS_2022/blob/main/class_exeRcises/18_Rnaseq_part_II.Rmd)
 
 
-### April 6th: Rnaseq Part III (Differential Expression DeSeq2)
+### April 8th: Rnaseq Part III (Differential Expression DeSeq2)
 
 -*- [19_Rnaseq_part_III](https://github.com/boulderrinnlab/CLASS_2022/blob/main/class_exeRcises/19_rnase_diff_expression.Rmd)
 
 
-### April 8th: Finalize RNAseq section (in case the above take more time)
+### April 11th: Finalize RNAseq section (in case the above take more time)
 
 
-### April 11th: Binding versus expression
+### April 13th: Binding versus expression
 
 -*- [20_binding_vs_expression](https://github.com/boulderrinnlab/CLASS_2022/blob/main/class_exeRcises/20_binding_versus_expression.Rmd)
 
-### April 13th: Outline next analyses, catchup time.
 
-### April 15: [X.RMD]() Knitting and compiling code.
+### April 15: Outline next analyses, catchup time.
+
+
+### April 18: [X.RMD]() Knitting and compiling code.
 
 *** Organize figures and results to make a presentation for April 25
-
-
-### April 18: organize figures and results
 
 
 ### April 20: organize figures and results
