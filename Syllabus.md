@@ -248,10 +248,11 @@ Zoom: https://cuboulder.zoom.us/j/97370826284
 
 ### March 30: ExploRing Data in R part IV : getting meta with promoter profile plots
 
+[slide presentation of metaplot logic](https://www.dropbox.com/s/v02r8eiu0a8nyg5/TSS%20Metaplot.key?dl=0)
+
 [video overview of promoter binding profile meta plots](https://youtu.be/Z4Z7MXV3kkg)
 
 -*- [16_meta_plots](https://github.com/boulderrinnlab/CLASS_2022/blob/main/class_exeRcises/16_meta_plots.Rmd)
-
 
 ### April 1st: Intuitive Statistics 
 
